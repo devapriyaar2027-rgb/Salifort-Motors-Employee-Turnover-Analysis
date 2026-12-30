@@ -67,3 +67,9 @@ Synthesized analytical insights and model outputs into clear, practical retentio
 3. **Mid-Tenure Retention Pathways:** Introduce career progression, mentorship, and promotion reviews around the 3-to-5-year tenure mark.
 4. **Predictive Retention Outreach:** Use the Random Forest model as an early-warning tool to prioritize supportive HR interventions for at-risk staff.
 
+## 📂 Project Deliverables
+* **Technical Analysis & ML Model:** `Salifort_Motors_Turnover_Analysis.ipynb` — Complete Python Exploratory Data Analysis (EDA), feature engineering, and Random Forest predictive modeling (98.58% accuracy).
+* **Executive Presentation:** `Salifort_Motors_Presentation.pdf` — 8-slide business storytelling deck summarizing key attrition drivers and actionable HR retention strategies for leadership.
+* **Business Requirement Document (BRD):** `Salifort_Motors_BRD.pdf` — Formal functional specifications, business rules, stakeholder matrix, and As-Is/To-Be workflows for the proposed HR Attrition Alert Dashboard.
+
+
